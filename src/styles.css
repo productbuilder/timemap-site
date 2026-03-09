@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #334155;
+  --border: #e2e8f0;
+  --link: #0b5fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.page {
+  display: block;
+}
+
+.section {
+  margin: 0 auto;
+  max-width: 1040px;
+  padding: 2rem 1.25rem;
+}
+
+.section-inner {
+  border-top: 1px solid var(--border);
+  padding-top: 2rem;
+}
+
+h2 {
+  margin: 0;
+  font-size: clamp(1.4rem, 2vw, 1.75rem);
+  line-height: 1.25;
+}
+
+.section-lead {
+  margin: 0.8rem 0 1.25rem;
+  max-width: 740px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.card-grid {
+  display: grid;
+  gap: 0.95rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.card p {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.link-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.link-list a {
+  color: var(--link);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.link-list a:hover,
+.link-list a:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+@media (max-width: 760px) {
+  .section {
+    padding-top: 1.6rem;
+    padding-bottom: 1.6rem;
+  }
+
+  .section-inner {
+    padding-top: 1.5rem;
+  }
+}

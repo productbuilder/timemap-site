@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TimeMap is an open platform for publishing and exploring collections across time and place."
+    />
+    <title>TimeMap</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <site-header></site-header>
+
+    <main id="home" class="page">
+      <hero-section></hero-section>
+
+      <content-section id="concept" title="What TimeMap Is" subtitle="TimeMap connects collections, places, and timelines in one open platform.">
+        <p>
+          TimeMap supports open collection publishing so institutions, communities, and individual projects can
+          share media in a consistent way.
+        </p>
+        <p>
+          It combines map and timeline exploration with modular services, making it useful for heritage initiatives,
+          public archives, research, and educational projects.
+        </p>
+        <p>
+          The platform is designed for interoperability and can work with multiple storage systems, including
+          distributed setups.
+        </p>
+      </content-section>
+
+      <section class="section" aria-labelledby="components-title">
+        <div class="section-inner">
+          <h2 id="components-title">Core Platform Components</h2>
+          <p class="section-lead">
+            TimeMap is modular by design. These components can evolve independently while staying compatible.
+          </p>
+          <div class="card-grid">
+            <article class="card">
+              <h3>Collector</h3>
+              <p>Create and curate collections with clear structure, media assets, and lightweight metadata.</p>
+            </article>
+            <article class="card">
+              <h3>Registrator</h3>
+              <p>Register and discover collections through open listings and shared identifiers.</p>
+            </article>
+            <article class="card">
+              <h3>Indexer</h3>
+              <p>Process collections and prepare data for reliable, fast querying and retrieval.</p>
+            </article>
+            <article class="card">
+              <h3>Viewer</h3>
+              <p>Explore collections across time and place through maps, timelines, and media browsing views.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <content-section title="Data and Format Ideas" subtitle="Portable, readable structures keep collections open and reusable.">
+        <ul>
+          <li><strong>Collection manifest:</strong> A clear entry point that describes each collection.</li>
+          <li><strong>Item metadata:</strong> Essential fields for time, location, source, and rights.</li>
+          <li><strong>Sidecar metadata:</strong> Extend records without changing source media files.</li>
+          <li><strong>Thumbnails and previews:</strong> Lightweight assets for fast browsing.</li>
+          <li><strong>Distributed storage:</strong> Keep media where it belongs while preserving discoverability.</li>
+          <li><strong>Open URLs:</strong> Human-readable links that are easy to share and reference.</li>
+        </ul>
+      </content-section>
+
+      <roadmap-section id="roadmap"></roadmap-section>
+
+      <section class="section" id="docs" aria-labelledby="docs-title">
+        <div class="section-inner">
+          <h2 id="docs-title">Docs and Learn More</h2>
+          <p class="section-lead">
+            Documentation is evolving alongside the platform. Start with these entry points.
+          </p>
+          <div class="link-list">
+            <a href="/docs/">Documentation overview</a>
+            <a href="/docs/architecture">Architecture notes</a>
+            <a href="/docs/data-format">Data format ideas</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
